@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<polygon points="256.0,55.6 294.4,146.3 282.0,214.5 230.0,214.5 217.6,146.3" fill="#6c4cff" fill-opacity="0.8"/>
+<polygon points="286.0,135.7 301.4,176.6 282.9,217.4 250.3,209.2 253.2,164.6" fill="#6c4cff" fill-opacity="0.5"/>
+<polygon points="344.0,168.0 331.4,219.1 291.0,247.1 264.9,221.0 292.9,180.6" fill="#8a5cff" fill-opacity="0.8"/>
+<polygon points="336.1,207.8 322.6,237.7 291.2,249.5 278.2,227.9 303.4,205.8" fill="#8a5cff" fill-opacity="0.5"/>
+<polygon points="456.4,256.0 365.7,294.4 297.5,282.0 297.5,230.0 365.7,217.6" fill="#a86bff" fill-opacity="0.8"/>
+<polygon points="376.3,286.0 335.4,301.4 294.6,282.9 302.8,250.3 347.4,253.2" fill="#a86bff" fill-opacity="0.5"/>
+<polygon points="344.0,344.0 292.9,331.4 264.9,291.0 291.0,264.9 331.4,292.9" fill="#c77dff" fill-opacity="0.8"/>
+<polygon points="304.2,336.1 274.3,322.6 262.5,291.2 284.1,278.2 306.2,303.4" fill="#c77dff" fill-opacity="0.5"/>
+<polygon points="256.0,456.4 217.6,365.7 230.0,297.5 282.0,297.5 294.4,365.7" fill="#e07ad8" fill-opacity="0.8"/>
+<polygon points="226.0,376.3 210.6,335.4 229.1,294.6 261.7,302.8 258.8,347.4" fill="#e07ad8" fill-opacity="0.5"/>
+<polygon points="168.0,344.0 180.6,292.9 221.0,264.9 247.1,291.0 219.1,331.4" fill="#c77dff" fill-opacity="0.8"/>
+<polygon points="175.9,304.2 189.4,274.3 220.8,262.5 233.8,284.1 208.6,306.2" fill="#c77dff" fill-opacity="0.5"/>
+<polygon points="55.6,256.0 146.3,217.6 214.5,230.0 214.5,282.0 146.3,294.4" fill="#8f86ff" fill-opacity="0.8"/>
+<polygon points="135.7,226.0 176.6,210.6 217.4,229.1 209.2,261.7 164.6,258.8" fill="#8f86ff" fill-opacity="0.5"/>
+<polygon points="168.0,168.0 219.1,180.6 247.1,221.0 221.0,247.1 180.6,219.1" fill="#6f7dff" fill-opacity="0.8"/>
+<polygon points="207.8,175.9 237.7,189.4 249.5,220.8 227.9,233.8 205.8,208.6" fill="#6f7dff" fill-opacity="0.5"/>
+<circle cx="256" cy="256" r="30.0" fill="#ffffff"/>
+<polygon points="256.0,220.2 269.6,248.3 265.2,272.5 246.8,272.5 242.4,248.3" fill="#6c4cff" fill-opacity="0.9"/>
+<polygon points="256.0,291.8 242.4,263.7 246.8,239.5 265.2,239.5 269.6,263.7" fill="#c77dff" fill-opacity="0.9"/>
+</svg>
