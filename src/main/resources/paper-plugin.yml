@@ -1,0 +1,10 @@
+name: Arcana
+version: '${version}'
+main: arcana.px.ArcanaPlugin
+bootstrapper: arcana.px.ArcanaBootstrap
+api-version: '26.3'
+author: pxotitas
+description: New enchantments for a vanilla+ server.
+permissions:
+  arcana.admin:
+    default: op
